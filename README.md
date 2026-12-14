@@ -78,4 +78,4 @@ npm run build
 
 ## Licencia y autoría
 
-Distribuido bajo la [Licencia MIT](./LICENSE) — totalmente libre para la comunidad, manteniendo la mención de autoría a **Javier Amado ([@KamiKeys](https://github.com/KamiKeys))**.
+Distribuido bajo la [Licencia MIT](./LICENSE) — totalmente libre para la comunidad, manteniendo la mención de autoría a **Javier Amado ([@ren-mura](https://github.com/ren-mura))**.
